@@ -5,7 +5,7 @@ let score = JSON.parse(localStorage.getItem('score')) || {
 };
 
 updateScoreElement();
-
+updateElement()
 /*
 if (!score) {
   score = {
